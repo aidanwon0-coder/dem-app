@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>ДЕМ - Денсаулық пен әл-ауқат</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Mobile App Container -->
+    <div class="app-container">
+        
+        <!-- Status Bar -->
+        <div class="status-bar">
+            <span class="time" id="clock">00:48</span>
+            <div class="status-icons">
+                <i class="fas fa-signal"></i>
+                <i class="fas fa-wifi"></i>
+                <i class="fas fa-battery-full"></i>
+                <span>28</span>
+            </div>
+        </div>
+
+        <!-- App Header -->
+        <div class="app-header">
+            <button class="header-btn"><i class="fas fa-times"></i></button>
+            <div class="header-logo">
+                <i class="fas fa-paw"></i>
+                <span>ДЕМ</span>
+            </div>
+            <button class="header-btn"><i class="fas fa-ellipsis-v"></i></button>
+        </div>
+
+        <!-- Tab Navigation -->
+        <div class="tab-nav" id="tabNav">
+            <button class="tab-btn active" data-tab="breath" style="--tab-color: #2196F3;">
+                <div class="tab-icon"><i class="fas fa-wind"></i></div>
+                <div class="tab-text">
+                    <span class="tab-title">Дем</span>
+                    <span class="tab-subtitle">Тыныс & Жаттығу</span>
+                </div>
+            </button>
+            <button class="tab-btn" data-tab="food" style="--tab-color: #FF9800;">
+                <div class="tab-icon"><i class="fas fa-apple-alt"></i></div>
+                <div class="tab-text">
+                    <span class="tab-title">Дем</span>
+                    <span class="tab-subtitle">Тамақтану</span>
+                </div>
+            </button>
+            <button class="tab-btn" data-tab="mood" style="--tab-color: #E040FB;">
+                <div class="tab-icon"><i class="fas fa-heart"></i></div>
+                <div class="tab-text">
+                    <span class="tab-title">Күй</span>
+                    <span class="tab-subtitle">Менталды денсаулық</span>
+                </div>
+            </button>
+            <button class="tab-btn" data-tab="day" style="--tab-color: #FFA000;">
+                <div class="tab-icon"><i class="fas fa-sun"></i></div>
+                <div class="tab-text">
+                    <span class="tab-title">Күн</span>
+                    <span class="tab-subtitle">Күнделікті әдеттер</span>
+                </div>
+            </button>
+        </div>
+
+        <!-- Main Content Area -->
+        <div class="main-content" id="mainContent">
+            
+            <!-- TAB 1: BREATH & EXERCISE -->
+            <div class="tab-content active" id="breath">
+                
+                <!-- Hero Section -->
+                <div class="hero-section glass-hero">
+                    <div class="hero-badge">
+                        <i class="fas fa-sparkles"></i>
+                        <span>Денсаулыққа апаратын жол</span>
+                    </div>
+                    <h1 class="hero-title">ДЕМ</h1>
+                    <p class="hero-desc">Денсаулық пен әл-ауқаттың толық гиді. Дене, рух және көңіл-күйіңізді жақсартыңыз.</p>
+                    
+                    <div class="hero-stats">
+                        <div class="stat-card glass">
+                            <span class="stat-num">4</span>
+                            <span class="stat-label">Модуль</span>
+                        </div>
+                        <div class="stat-card glass">
+                            <span class="stat-emoji">🐱</span>
+                            <span class="stat-label">Жақсы көңіл-күй</span>
+                        </div>
+                        <div class="stat-card glass">
+                            <span class="stat-emoji">💚</span>
+                            <span class="stat-label">Денсаулық</span>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-image">
+                        <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=400&h=300&fit=crop" alt="Cat">
+                    </div>
+                </div>
+
+                <!-- Breathing Techniques -->
+                <div class="section-card glass breathe-section">
+                    <div class="section-icon breathe-icon">
+                        <i class="fas fa-lungs"></i>
+                    </div>
+                    <h2 class="section-title">Тыныс алу техникалары</h2>
+                    <p class="section-desc">Дұрыс тыныс алу стресті азайтып, ойлау қабілетін жақсартады. Медитация мен релаксацияға көмектеседі.</p>
+                    <div class="breathe-list">
+                        <div class="breathe-item">
+                            <div class="breathe-dot blue"></div>
+                            <span>4-7-8 техникасы (ұйқы үшін)</span>
+                        </div>
+                        <div class="breathe-item">
+                            <div class="breathe-dot cyan"></div>
+                            <span>Диафрагмалық тыныс алу</span>
+                        </div>
+                        <div class="breathe-item">
+                            <div class="breathe-dot sky"></div>
+                            <span>Бокс тыныс алу (концентрация үшін)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Activity Section -->
+                <div class="section-card glass activity-section">
+                    <div class="section-icon activity-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h2 class="section-title">Қозғалыс белсенділігі</h2>
+                    <p class="section-desc">Күнделікті жаттығулар денсаулығыңызды нығайтады.</p>
+                    <div class="activity-stats">
+                        <div class="activity-stat">
+                            <span class="activity-num">30</span>
+                            <span class="activity-label">минут/күн</span>
+                        </div>
+                        <div class="activity-stat">
+                            <span class="activity-num">5</span>
+                            <span class="activity-label">күн/апта</span>
+                        </div>
+                        <div class="activity-stat">
+                            <span class="activity-emoji">💪</span>
+                            <span class="activity-label">күш</span>
+                        </div>
+                    </div>
+                    <div class="activity-image">
+                        <img src="https://images.unsplash.com/photo-1519052537078-e6302a4968d4?w=400&h=200&fit=crop" alt="Cat stretching">
+                    </div>
+                </div>
+
+                <!-- Yoga Section -->
+                <div class="section-card glass yoga-section">
+                    <div class="section-icon yoga-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h2 class="section-title">Йога жаттығулары</h2>
+                    <p class="section-desc">Дене мен рухты тепе-теңдікте ұстайтын ежелгі тәжірибе.</p>
+                    <div class="yoga-list">
+                        <div class="yoga-item">
+                            <div class="yoga-dot"></div>
+                            <span>Таңғы салемдесу (5 минут)</span>
+                        </div>
+                        <div class="yoga-item">
+                            <div class="yoga-dot"></div>
+                            <span>Созылу жаттығулары</span>
+                        </div>
+                        <div class="yoga-item">
+                            <div class="yoga-dot"></div>
+                            <span>Медитативті йога</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- TAB 2: FOOD -->
+            <div class="tab-content" id="food">
+                
+                <!-- Hero with cat -->
+                <div class="hero-section food-hero">
+                    <div class="hero-image-full">
+                        <img src="https://images.unsplash.com/photo-1513245543132-31f507417b26?w=400&h=250&fit=crop" alt="Cat">
+                    </div>
+                </div>
+
+                <!-- Calorie Counter -->
+                <div class="section-card glass calorie-section">
+                    <div class="section-icon calorie-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h2 class="section-title">Калория есептеу</h2>
+                    <p class="section-desc">Күнделікті калория мөлшеріңізді есептеп, салмақты басқарыңыз.</p>
+                    <div class="calorie-display">
+                        <div class="calorie-row">
+                            <span class="calorie-label">Күндік норма:</span>
+                            <span class="calorie-value">2000</span>
+                        </div>
+                        <div class="calorie-progress">
+                            <div class="calorie-bar">
+                                <div class="calorie-fill" style="width: 65%;"></div>
+                            </div>
+                        </div>
+                        <div class="calorie-row detail">
+                            <span class="calorie-label">Тұтынылған: 1300 ккал</span>
+                            <span class="calorie-remaining">700 қалды</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recipes -->
+                <div class="section-card glass recipes-section">
+                    <div class="section-icon recipes-icon">
+                        <i class="fas fa-apple-alt"></i>
+                    </div>
+                    <h2 class="section-title">Пайдалы рецепттер</h2>
+                    <div class="recipe-list">
+                        <div class="recipe-item">
+                            <span class="recipe-name">Қой сорпасы</span>
+                            <div class="recipe-meta">
+                                <span class="recipe-cal"><i class="fas fa-fire"></i> 250 ккал</span>
+                                <span class="recipe-protein"><i class="fas fa-dumbbell"></i> 25г</span>
+                                <span class="recipe-time"><i class="fas fa-clock"></i> 45 мин</span>
+                                <span class="recipe-icon"><i class="fas fa-utensils"></i></span>
+                            </div>
+                        </div>
+                        <div class="recipe-item">
+                            <span class="recipe-name">Көк салат</span>
+                            <div class="recipe-meta">
+                                <span class="recipe-cal"><i class="fas fa-fire"></i> 120 ккал</span>
+                                <span class="recipe-protein"><i class="fas fa-dumbbell"></i> 8г</span>
+                                <span class="recipe-time"><i class="fas fa-clock"></i> 10 мин</span>
+                                <span class="recipe-icon"><i class="fas fa-utensils"></i></span>
+                            </div>
+                        </div>
+                        <div class="recipe-item">
+                            <span class="recipe-name">Балық қуырмак</span>
+                            <div class="recipe-meta">
+                                <span class="recipe-cal"><i class="fas fa-fire"></i> 180 ккал</span>
+                                <span class="recipe-protein"><i class="fas fa-dumbbell"></i> 16г</span>
+                                <span class="recipe-time"><i class="fas fa-clock"></i> 15 мин</span>
+                                <span class="recipe-icon"><i class="fas fa-utensils"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Water Tracker -->
+                <div class="section-card glass water-section">
+                    <div class="water-bg-animation" id="waterBg"></div>
+                    <div class="section-icon water-icon">
+                        <i class="fas fa-tint"></i>
+                    </div>
+                    <h2 class="section-title">Су ішу режімі</h2>
+                    <p class="section-desc">Күнделікті 8 стакан су ішу ұсынылады.</p>
+                    <div class="water-tracker">
+                        <div class="water-cups">
+                            <div class="water-cup filled" data-cup="1"><i class="fas fa-tint"></i></div>
+                            <div class="water-cup filled" data-cup="2"><i class="fas fa-tint"></i></div>
+                            <div class="water-cup filled" data-cup="3"><i class="fas fa-tint"></i></div>
+                            <div class="water-cup filled" data-cup="4"><i class="fas fa-tint"></i></div>
+                            <div class="water-cup filled" data-cup="5"><i class="fas fa-tint"></i></div>
+                            <div class="water-cup" data-cup="6"><i class="fas fa-tint"></i></div>
+                            <div class="water-cup" data-cup="7"><i class="fas fa-tint"></i></div>
+                            <div class="water-cup" data-cup="8"><i class="fas fa-tint"></i></div>
+                        </div>
+                        <div class="water-status">
+                            <span class="water-count">5/8 стакан</span>
+                            <span class="water-encourage">Жақсы барасыз!</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- TAB 3: MOOD (MENTAL HEALTH) -->
+            <div class="tab-content" id="mood">
+                
+                <!-- Hero -->
+                <div class="hero-section mood-hero">
+                    <div class="hero-image-full">
+                        <img src="https://images.unsplash.com/photo-1513360371669-4adf3dd7dff8?w=400&h=250&fit=crop" alt="Cat relaxing">
+                    </div>
+                </div>
+
+                <!-- Psychological Tests -->
+                <div class="section-card glass tests-section">
+                    <div class="section-icon tests-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h2 class="section-title">Психологиялық тесттер</h2>
+                    <p class="section-desc">Өзіңізді жақсырақ танып біліңіз.</p>
+                    <div class="test-list">
+                        <div class="test-item">
+                            <div class="test-info">
+                                <span class="test-name">Стресс деңгейі</span>
+                                <span class="test-duration">5 минут • 12 сұрақ</span>
+                            </div>
+                            <div class="test-icon"><i class="fas fa-chart-bar"></i></div>
+                        </div>
+                        <div class="test-item">
+                            <div class="test-info">
+                                <span class="test-name">Эмоционалды интеллект</span>
+                                <span class="test-duration">10 минут • 20 сұрақ</span>
+                            </div>
+                            <div class="test-icon pink"><i class="fas fa-brain"></i></div>
+                        </div>
+                        <div class="test-item">
+                            <div class="test-info">
+                                <span class="test-name">Бақыт индексі</span>
+                                <span class="test-duration">7 минут • 15 сұрақ</span>
+                            </div>
+                            <div class="test-icon yellow"><i class="fas fa-smile"></i></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mood Tracking -->
+                <div class="section-card glass moodtrack-section">
+                    <div class="mood-week">
+                        <div class="mood-day"><i class="fas fa-smile"></i></div>
+                        <div class="mood-day"><i class="fas fa-smile"></i></div>
+                        <div class="mood-day"><i class="fas fa-meh"></i></div>
+                        <div class="mood-day active"><i class="fas fa-smile-beam"></i></div>
+                        <div class="mood-day"><i class="fas fa-smile"></i></div>
+                        <div class="mood-day"><i class="fas fa-meh"></i></div>
+                        <div class="mood-day"><i class="fas fa-smile"></i></div>
+                    </div>
+                    <h3 class="mood-subtitle">Аптаңыз статистикасы:</h3>
+                    
+                    <h2 class="section-title">Көңіл-күй бақылау</h2>
+                    <p class="section-desc mood-q">Бүгін өзіңізді қалай сезінесіз?</p>
+                    <div class="mood-grid">
+                        <div class="mood-card happy">
+                            <span class="mood-emoji">😊</span>
+                            <span class="mood-label">Қуанышты</span>
+                        </div>
+                        <div class="mood-card calm">
+                            <span class="mood-emoji">😌</span>
+                            <span class="mood-label">Тыныш</span>
+                        </div>
+                        <div class="mood-card sad">
+                            <span class="mood-emoji">😔</span>
+                            <span class="mood-label">Көңілсіз</span>
+                        </div>
+                        <div class="mood-card anxious">
+                            <span class="mood-emoji">😰</span>
+                            <span class="mood-label">Мазасыз</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Meditation -->
+                <div class="section-card glass meditation-section">
+                    <div class="section-icon meditation-icon">
+                        <i class="fas fa-om"></i>
+                    </div>
+                    <h2 class="section-title">Медитация</h2>
+                    <p class="section-desc">Ойды тазартып, ішкі тыныштыққа жетіңіз.</p>
+                    <div class="meditation-list">
+                        <div class="meditation-item">
+                            <div class="meditation-icon"><i class="fas fa-sun"></i></div>
+                            <div class="meditation-info">
+                                <span class="meditation-name">Таңғы медитация</span>
+                                <span class="meditation-duration">10 минут • Бастаушылар</span>
+                            </div>
+                            <button class="meditation-play"><i class="fas fa-play"></i></button>
+                        </div>
+                        <div class="meditation-item">
+                            <div class="meditation-icon night"><i class="fas fa-moon"></i></div>
+                            <div class="meditation-info">
+                                <span class="meditation-name">Ұйқы алдында</span>
+                                <span class="meditation-duration">15 минут • Релаксация</span>
+                            </div>
+                            <button class="meditation-play"><i class="fas fa-play"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- TAB 4: DAILY HABITS -->
+            <div class="tab-content" id="day">
+                
+                <!-- Hero -->
+                <div class="hero-section day-hero">
+                    <div class="hero-image-full">
+                        <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?w=400&h=250&fit=crop" alt="Cat sleeping">
+                    </div>
+                </div>
+
+                <!-- Sleep Schedule -->
+                <div class="section-card glass sleep-section">
+                    <div class="section-icon sleep-icon">
+                        <i class="fas fa-moon"></i>
+                    </div>
+                    <h2 class="section-title">Ұйқы режімі</h2>
+                    <p class="section-desc">Сапалы ұйқы - денсаулық кепілі. Тәулігіне 7-9 сағат ұйықтау ұсынылады.</p>
+                    <div class="sleep-tracker">
+                        <div class="sleep-times">
+                            <div class="sleep-time">
+                                <span class="sleep-label">Тесектен шығу</span>
+                                <span class="sleep-value wake">07:00</span>
+                            </div>
+                            <div class="sleep-divider">
+                                <img src="https://images.unsplash.com/photo-1495616811223-4d98c6e9c869?w=80&h=80&fit=crop" alt="sunset" class="sleep-sun">
+                            </div>
+                            <div class="sleep-time">
+                                <span class="sleep-label">Ұйықтау</span>
+                                <span class="sleep-value sleep-time-val">23:00</span>
+                            </div>
+                        </div>
+                        <div class="sleep-bar">
+                            <div class="sleep-fill" style="width: 88%;"></div>
+                        </div>
+                        <div class="sleep-result">
+                            <span>8 сағат ұйқы</span>
+                            <span class="sleep-good">✓ Өте жақсы!</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Daily Plan -->
+                <div class="section-card glass plan-section">
+                    <div class="section-icon plan-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h2 class="section-title">Күнделікті жоспар</h2>
+                    <div class="plan-list">
+                        <div class="plan-item done">
+                            <div class="plan-check"><i class="fas fa-check"></i></div>
+                            <span class="plan-time">07:00</span>
+                            <span class="plan-name">Таңғы жаттығу</span>
+                        </div>
+                        <div class="plan-item done">
+                            <div class="plan-check"><i class="fas fa-check"></i></div>
+                            <span class="plan-time">08:00</span>
+                            <span class="plan-name">Денсаулық таңғы ас</span>
+                        </div>
+                        <div class="plan-item done">
+                            <div class="plan-check"><i class="fas fa-check"></i></div>
+                            <span class="plan-time">12:00</span>
+                            <span class="plan-name">Медитация (10 мин)</span>
+                        </div>
+                        <div class="plan-item">
+                            <div class="plan-check empty"></div>
+                            <span class="plan-time">18:00</span>
+                            <span class="plan-name">Кешкі серуен</span>
+                        </div>
+                        <div class="plan-item">
+                            <div class="plan-check empty"></div>
+                            <span class="plan-time">22:00</span>
+                            <span class="plan-name">Оқу / релаксация</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Habits Challenge -->
+                <div class="section-card glass habits-section">
+                    <div class="section-icon habits-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h2 class="section-title">Пайдалы әдеттер челленджі</h2>
+                    <p class="section-desc">21 күн ішінде жаңа әдет қалыптастырыңыз!</p>
+                    <div class="habits-list">
+                        <div class="habit-item">
+                            <span class="habit-name">Таңертен сегіз стакан су ішу</span>
+                            <div class="habit-progress">
+                                <div class="habit-bar"><div class="habit-fill" style="width: 57%;"></div></div>
+                                <span class="habit-days"><i class="fas fa-fire"></i> 12 күн</span>
+                            </div>
+                        </div>
+                        <div class="habit-item">
+                            <span class="habit-name">10,000 қадам жүру</span>
+                            <div class="habit-progress">
+                                <div class="habit-bar"><div class="habit-fill" style="width: 38%;"></div></div>
+                                <span class="habit-days"><i class="fas fa-fire"></i> 8 күн</span>
+                            </div>
+                        </div>
+                        <div class="habit-item">
+                            <span class="habit-name">7 сағат ұйықтау</span>
+                            <div class="habit-progress">
+                                <div class="habit-bar"><div class="habit-fill" style="width: 71%;"></div></div>
+                                <span class="habit-days"><i class="fas fa-fire"></i> 15 күн</span>
+                            </div>
+                        </div>
+                        <div class="habit-item">
+                            <span class="habit-name">Күнделік жазу</span>
+                            <div class="habit-progress">
+                                <div class="habit-bar"><div class="habit-fill" style="width: 24%;"></div></div>
+                                <span class="habit-days"><i class="fas fa-fire"></i> 5 күн</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="streak-card">
+                        <span class="streak-label">Жалпы streak</span>
+                        <span class="streak-num">40 <i class="fas fa-fire"></i></span>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Footer -->
+        <div class="app-footer">
+            <div class="footer-logo">
+                <span class="footer-emoji">🐱</span>
+                <span class="footer-brand">ДЕМ</span>
+            </div>
+            <p class="footer-desc">Денсаулық пен бақыт - күнделікті өмір сапасы</p>
+            <div class="footer-bottom">
+                <span>© 2026 ДЕМ</span>
+                <span>Барлық құқықтар қорғалған</span>
+            </div>
+        </div>
+
+        <!-- Bottom Nav -->
+        <div class="bottom-nav">
+            <button class="bottom-btn active" data-tab="breath">
+                <i class="fas fa-wind"></i>
+                <span>Дем</span>
+            </button>
+            <button class="bottom-btn" data-tab="food">
+                <i class="fas fa-apple-alt"></i>
+                <span>Тамақ</span>
+            </button>
+            <button class="bottom-btn" data-tab="mood">
+                <i class="fas fa-heart"></i>
+                <span>Күй</span>
+            </button>
+            <button class="bottom-btn" data-tab="day">
+                <i class="fas fa-sun"></i>
+                <span>Күн</span>
+            </button>
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
